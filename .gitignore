@@ -1,0 +1,14 @@
+# downloaded dataset (torchvision re-downloads it automatically)
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
